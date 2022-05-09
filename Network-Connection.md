@@ -1,0 +1,12 @@
+- In pokemon centres, the NPC on the left can be interacted with to allow you to connect to other players for trading or battling.
+    - You can only connect to other trainers if you are on the same network.
+    - If you are on the same network but can't connect to each other, it might be because the network doesn't allow you to see each other or because your device doesn't allow connections from other devices on the network. Check these settings.
+    - If your network isn't working, try to use a mobile hotspot and both connect to it. This will put you on the same network and you should be able to connect with each other.
+- When you talk to them, they will give you the option of being the server or being the client.
+- One player should choose to be the client and the other should choose to be the server.
+- Both players should choose to trade or battle. If both players don't have the same option selected here, they won't be able to connect to each other.
+- The server player won't be able to edit the address box value but the value shown is their address.
+- The client player should enter the address in the server player's address box into their own address box.
+- The port box can almost always be __left empty__ and will default to the default port (port 59004).
+- The client and server must be using the same port or else they won't be able to connect to each other.
+- Optionally, when wanting to battle, the server can choose to set the level of both trainers' pokemon to some level from the dropdown menu on the right side of the screen. This __will not effect__ the trainers' actual pokemon but will only allow them to have a battle with pokemon of the same level.
