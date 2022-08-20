@@ -5,12 +5,8 @@
 
 # Keyboard Controls
 
-Movement - WASD or arrow keys
-
-Interact/Select - J or F
-
-Cancel - K or Q
-
-Run (hold) - LShift or K
-
+Movement - WASD or arrow keys  
+Interact/Select - J or F  
+Cancel - K or Q  
+Run (hold) - LShift or K  
 Menu - L or E
